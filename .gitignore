@@ -11,3 +11,5 @@ __pycache__/
 *.pyc
 .DS_Store
 >>>>>>> 37e663ba069107c96ac034f7653c6554ed528719
+venv/
+.DS_Store
