@@ -133,3 +133,23 @@ elif date == "Dec 31":
 elif date == "Jan 1":
     print("It's new years!")
 # %%
+
+
+#BACK HERE! AGAIN!
+#Combining conditions
+number = int(input('Please type in a number: '))
+if number >= 5 and number <= 8:
+    print('The number is between 5 and 8')
+# %%
+number = int(input('Please type in a number: '))
+if number < 5 or number > 8:
+    print('The number is not within the range of 5 to 8')
+
+# %%
+#Alternatively
+number = int(input("Please type in a number: "))
+if not (number >= 5 and number <= 8):
+    print('The number is not within a range of 5 to 8.')
+
+# %%
+#Combining and Chaining conditions
